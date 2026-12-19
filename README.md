@@ -1,2 +1,24 @@
-# key-membrane-dashboard
-key-membrane-dashboard
+# 键盘膜生产看板
+
+一个面向仓管与生产计划场景的响应式 Web 原型，包含看板、销售订单、生产工单、采购跟单、库存物料和基础 MRP 示例。
+
+## 本地运行
+
+需要 Node.js 20 或更高版本。
+
+```bash
+npm install
+npm run dev
+```
+
+浏览器访问终端显示的本地地址。
+
+## 构建
+
+```bash
+npm run build
+```
+
+构建产物位于 `dist/`。
+
+> 当前使用虚拟示例数据，不包含真实公司、客户、供应商或库存信息。
